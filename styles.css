@@ -240,3 +240,16 @@ textarea { resize: vertical; min-height: 130px; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Give the company logo room in the hero while softening its edges. */
+.nav-home { color: var(--muted); text-decoration: none; font-weight: 600; }
+.hero-brand { width: min(100%, 440px); margin-bottom: 1.5rem; }
+.hero-brand .brand-crop { box-shadow: none; mask-image: radial-gradient(ellipse at center, #000 55%, transparent 100%); }
+
+/* Place the logo alongside the introduction. */
+.hero-grid { grid-template-columns: 1.2fr 1fr; gap: 2rem; }
+.hero-brand { width: 100%; max-width: none; margin: 0; }
+@media (max-width: 960px) { .hero-grid { grid-template-columns: 1fr; } .hero-brand { max-width: 440px; } }
+
+/* Recompose the original artwork without stretching it. */
+.stacked-logo { display: block; width: 100%; height: auto; }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-label="Precision Code (Pty) Ltd — Engineering Tomorrow’s Workflows">
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<rect x="245" y="55" width="410" height="260" rx="15" stroke-width="16"/>
+<path d="M215 335h470l-35 30H250z" stroke-width="13"/>
+<path d="M315 120h125 M315 160h235 M315 200h175 M315 240h210" stroke-width="14"/>
+</g>
+<g fill="#fff" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold">
+<text x="450" y="465" font-size="52" textLength="815" lengthAdjust="spacingAndGlyphs">PRECISION CODE (PTY) LTD</text>
+<text x="450" y="535" font-size="38" textLength="720" lengthAdjust="spacingAndGlyphs">Engineering Tomorrow’s Workflows</text>
+</g></svg>
